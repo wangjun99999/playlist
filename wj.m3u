@@ -913,16 +913,33 @@ https://cdn.qd.je/163189/fhhk
 
 
 
-#EXTINF:-1 tvg-id="stream-9afe359c-8438-4b1f-8f1f-18c461331e04" tvg-name="澳門Macau" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80Macau.png" group-title="澳门频道",澳門Macau
-https://cdn.qd.je/163189/as
-#EXTINF:-1 tvg-id="stream-9fd02034-414a-45ec-81be-4a415266d735" tvg-name="澳視澳門" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E8%A6%96%E6%BE%B3%E9%96%80.png" group-title="澳门频道",澳視澳門
+
+
+
+
+#EXTINF:-1 tvg-id="stream-9fd02034-414a-45ec-81be-4a415266d735" tvg-name="澳視澳門" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E8%A6%96%E6%BE%B3%E9%96%80.png" group-title="澳门频道",澳視澳門 91台
 https://cdn.qd.je/163189/asam
-#EXTINF:-1 tvg-id="stream-82f078f5-d0ee-48a0-a505-901231b7a80f" tvg-name="澳門體育" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E9%AB%94%E8%82%B2.png" group-title="澳门频道",澳門體育
+https://globallive.tdm.com.mo/ch1/ch1.live/chunklist_w465003227.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E8%A6%96%E8%91%A1%E6%96%87.png" group-title="澳门频道",澳視葡文 92台
+https://globallive.tdm.com.mo/ch2/ch2.live/chunklist_w1225221617.m3u8
+#EXTINF:-1 tvg-id="stream-82f078f5-d0ee-48a0-a505-901231b7a80f" tvg-name="澳門體育" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E9%AB%94%E8%82%B2.png" group-title="澳门频道",澳門體育 93台
 https://cdn.qd.je/163189/amty
-#EXTINF:-1 tvg-id="stream-83cb8bfe-0a85-497c-84eb-664277e72ecc" tvg-name="澳門綜藝" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E7%B6%9C%E8%97%9D.png" group-title="澳门频道",澳門綜藝
+https://globallive.tdm.com.mo/ch4/sport_ch4.live/chunklist_w1477283611.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E8%B3%87%E8%A8%8A.png" group-title="澳门频道",澳門資訊 94台
+https://globallive.tdm.com.mo/ch5/info_ch5.live/chunklist_w875711601.m3u8
+#EXTINF:-1 tvg-id="stream-83cb8bfe-0a85-497c-84eb-664277e72ecc" tvg-name="澳門綜藝" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E7%B6%9C%E8%97%9D.png" group-title="澳门频道",澳門綜藝 95台
 https://cdn.qd.je/163189/amzy
+https://globallive.tdm.com.mo/ch6/hd_ch6.live/chunklist_w1262937909.m3u8
+#EXTINF:-1 tvg-id="stream-9afe359c-8438-4b1f-8f1f-18c461331e04" tvg-name="澳門Macau" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80Macau.png" group-title="澳门频道",澳門Macau 96台
+https://cdn.qd.je/163189/as
+https://globallive.tdm.com.mo/ch3/ch3.live/chunklist_w1207842298.m3u8
 #EXTINF:-1 tvg-id="stream-e0bfdd5d-0e71-4f60-9b5b-3b451be18c3b" tvg-name="澳門蓮花" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%97%A8%E8%8E%B2%E8%8A%B1.png" group-title="澳门频道",澳門蓮花
 https://cdn.qd.je/163189/amlh
+https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=96ad50f9d51e081d42e10519c91a89d3-dc2f27e166cf011b71aab29140d2ccbf&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
+
+
+
+
 
 
 
