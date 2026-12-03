@@ -2021,7 +2021,7 @@ http://moul4tv.xyz:80/play/live.php?mac=00:1A:79:88:77:ec&stream=1284557&extensi
 #EXTINF:-1 tvg-id="stream-e9411203-ef6d-4df3-be30-d5b657f6c9d8" tvg-name="Sky Sports 2 4K" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/UK/Sky%20Sports%20UHD.png" group-title="4K/UHD",Sky Sports 2 4K
 http://moul4tv.xyz:80/play/live.php?mac=00:1A:79:88:77:ec&stream=1284556&extension=ts&play_token=hZYgUx1nJX
 #EXTINF:-1 tvg-id="stream-04eda59f-cbd7-4fc3-853f-8fd333d65b54" tvg-name="Sky Bundesliga" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/DE/Sky%20Sport%20Bundesliga%20UHD.png" group-title="4K/UHD",Sky Bundesliga 4K
-
+http://moul4tv.xyz:80/play/live.php?mac=00:1A:79:88:77:ec&stream=853870&extension=ts&play_token=SpY07u4cFO
 #EXTINF:-1 tvg-id="stream-7e4eba5b-51b0-4007-87fa-82a296046f7d" tvg-name="Sky Sport" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/DE/Sky%20Sport%20UHD.png" group-title="4K/UHD",Sky Sport 4K
 http://moul4tv.xyz:80/play/live.php?mac=00:1A:79:88:77:ec&stream=1284559&extension=ts&play_token=9F0Hw1vs8W
 #EXTINF:-1 tvg-id="stream-e735a396-a840-4568-89e1-a31f548d519a" tvg-name="SKY SPORT 1 NZ 4K" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/NZ/Sky%20Sport%201%204K.png" group-title="4K/UHD",Sky Sport 1 NZ 4K
