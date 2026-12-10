@@ -2892,157 +2892,137 @@ http://192.168.2.98:34687/play?id=ziggo-sport-1-nl
 
 
 
-#EXTINF:-1 group-title="韩国频道" tvg-logo="",spotv1
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SPOTV.png",SPOTV1
 #EXTVLCOPT:http-Cookie=spotv_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=spotv
-#EXTINF:-1 group-title="韩国频道",spotv2
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SPOTV2.png",SPOTV2
 #EXTVLCOPT:http-Cookie=spotv2_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=spotv2
-#EXTINF:-1 group-title="韩国频道",kbs_n_sports
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/KBS%20N%20Sports.png",KBS N Sports
 #EXTVLCOPT:http-Cookie=kbs_n_sports_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=kbs_n_sports
-#EXTINF:-1 group-title="韩国频道",mbc_sports
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/MBC%20Sports%2B.png",MBC Sports+
 #EXTVLCOPT:http-Cookie=mbc_sports_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=mbc_sports
-#EXTINF:-1 group-title="韩国频道",sbs_sports
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SBS%20Sports.png",SBS Sports
 #EXTVLCOPT:http-Cookie=sbs_sports_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_sports
-#EXTINF:-1 group-title="韩国频道",tvn_sports
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/tvN%20Sports.png",tvN Sports
 #EXTVLCOPT:http-Cookie=tvn_sports_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=tvn_sports
-#EXTINF:-1 group-title="韩国频道",sky_sports
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/ENA%20Sports.png",ENA Sports
 #EXTVLCOPT:http-Cookie=sky_sports_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=sky_sports
-#EXTINF:-1 group-title="韩国频道",spotv_prime
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SPOTV%20Prime%2B.png",SPOTV Prime+
 #EXTVLCOPT:http-Cookie=spotv_prime_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_prime
-#EXTINF:-1 group-title="韩国频道",spotv_prime2
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SPOTV%20Prime2.png",SPOTV Prime2
 #EXTVLCOPT:http-Cookie=spotv_prime2_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_prime2
-#EXTINF:-1 group-title="韩国频道",spotv_prime1
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SPOTV%20Prime1.png",SPOTV Prime1
 #EXTVLCOPT:http-Cookie=spotv_prime1v_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_prime1
-#EXTINF:-1 group-title="韩国频道",ena
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/ENA.png",ENA
 #EXTVLCOPT:http-Cookie=ena_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=ena
-#EXTINF:-1 group-title="韩国频道",ocn
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/OCN.png",OCN
 #EXTVLCOPT:http-Cookie=ocn__cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=ocn
-#EXTINF:-1 group-title="韩国频道",ocn_movies2
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/OCN%20Movies2.png",OCN Movies2
 #EXTVLCOPT:http-Cookie=ocn_movies2_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=ocn_movies2
-#EXTINF:-1 group-title="韩国频道",ocn_movies
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/OCN%20Movies.png",OCN Movies
 #EXTVLCOPT:http-Cookie=ocn_movies_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=ocn_movies
-#EXTINF:-1 group-title="韩国频道",inet
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/Inet%20TV.png",Inet TV
 #EXTVLCOPT:http-Cookie=inet_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=inet
-#EXTINF:-1 group-title="韩国频道",ihq
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/IHQ.png",IHQ
 #EXTVLCOPT:http-Cookie=ihq_tv_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=ihq
-#EXTINF:-1 group-title="韩国频道",sbs_plus
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SBS%20Plus.png",SBS Plus
 #EXTVLCOPT:http-Cookie=sbs_plus_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_plus
-#EXTINF:-1 group-title="韩国频道",nat_geo_wild
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/LT/National%20Geographic%20Wild.png",National Geographic Wild
 #EXTVLCOPT:http-Cookie=nat_geo_wild_tv_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=nat_geo_wild
-#EXTINF:-1 group-title="韩国频道",channel_e
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/Channel%20E.png",Channel E
 #EXTVLCOPT:http-Cookie=channel_e_tv_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=channel_e
-#EXTINF:-1 group-title="韩国频道",j_golf
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/JTBC%20Golf.png",JTBC Golf
 #EXTVLCOPT:http-Cookie=j_golf_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=j_golf
-#EXTINF:-1 group-title="韩国频道",sbs_golf
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SBS%20Golf.png",SBS Golf
 #EXTVLCOPT:http-Cookie=sbs_golf_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_golf
-#EXTINF:-1 group-title="韩国频道",spotv_golf
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/SpoTV%20Golf%20%26%20Health.png",SPOTV Golf & Health
 #EXTVLCOPT:http-Cookie=spotv_golf_health_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_golf_health
-#EXTINF:-1 group-title="韩国频道",낚시 TV
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/%EB%82%9A%EC%8B%9C%20TV.png",낚시 TV
 #EXTVLCOPT:http-Cookie=fishing_tv_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=fishing_tv
-#EXTINF:-1 group-title="韩国频道",바둑TV
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/%EB%B0%94%EB%91%91TV.png",바둑TV
 #EXTVLCOPT:http-Cookie=baduk_tv_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=baduk_tv
-#EXTINF:-1 group-title="韩国频道",빌리어즈TV
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/%EB%B9%8C%EB%A6%AC%EC%96%B4%EC%A6%88TV.png",빌리어즈TV
 #EXTVLCOPT:http-Cookie=billiards_tv_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=billiards_tv
-#EXTINF:-1 group-title="韩国频道",브레인티비
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/%EB%B8%8C%EB%A0%88%EC%9D%B8%ED%8B%B0%EB%B9%84.png",브레인티비
 #EXTVLCOPT:http-Cookie=brain_tv_replace_cookie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 http://124.222.153.240/kakaotv/get_channel.php?channel=brain_tv
 
-#EXTINF:-1 group-title="韩国频道" tvg-logo="https://hahatv3.com/data/tv/icons/C006.png" [KRTV] , KBS1
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/KBS1.png",KBS1
 https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="https://hahatv3.com/data/tv/icons/C007.png" [KRTV] , KBS2 
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/KBS2.png",KBS2 
 https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="https://hahatv3.com/data/tv/icons/0HuZEjvo2B.png" [KRTV korea2] , MBC
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/MBC.png",MBC
 https://backup.760515.xyz/playlist/MBC-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="https://hahatv3.com/data/tv/icons/C025.png" [KRTV Korea2] , 채널A
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/Channel%20A.png",채널A
 https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="https://hahatv3.com/data/tv/icons/QnbAgi9fWM.png" Yonhap [삼성티브] , 연합뉴스TV
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4.png",연합뉴스TV
 https://backup.760515.xyz/playlist/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="" [KRTV] , MBN플러스
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/MBN%ED%94%8C%EB%9F%AC%EC%8A%A4.png",MBN플러스
 https://backup.760515.xyz/playlist/MBN%20%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="" [KRTV] , ,채널A플러스
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/%EC%B1%84%EB%84%90A%ED%94%8C%EB%9F%AC%EC%8A%A4.png",채널A플러스
 https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="" [KRTV] , tvN Show 
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/tvN%20Show.png",tvN Show 
 https://backup.760515.xyz/playlist/tvN%20SHOW-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="" [KRTV] ,tvN Drama 
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/tvN%20Drama.png",tvN Drama 
 https://backup.760515.xyz/playlist/tvN%20DRAMA-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="" [KRTV] , tvN Story
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/tvN%20STORY.png",tvN Story
 https://backup.760515.xyz/playlist/tvN%20STORY-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR3600001J9_20251029T003200SQUARE.png", JTBC2
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/JTBC2.png",JTBC2
 https://backup.760515.xyz/playlist/JTBC2-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR3600002ZY_20251029T003203SQUARE.png", JTBC4 
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR3600002ZY_20251029T003203SQUARE.png",JTBC4 
 https://backup.760515.xyz/playlist/JTBC4-playlist.m3u8
-#EXTINF:-1 group-title="韩国频道" [East1001] , YTN2
+#EXTINF:-1 group-title="韩国频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/KR/YTN2.png",YTN2
 https://backup.760515.xyz/playlist/YTN2-playlist.m3u8
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -3313,6 +3293,8 @@ https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
 
 #EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/goshogi/channel_logo",囲碁・将棋
 https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+
+
 
 
 
