@@ -472,17 +472,17 @@ http://39.77.161.195:4002/rtp/239.253.254.132:8000
 
 
 
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/东方卫视.png" group-title="上海频道",东方卫视
+#EXTINF:-1 tvg-id="stream-6d388cee-718c-4d35-9628-f966a26788f5" tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/东方卫视.png" group-title="上海频道",东方卫视
 http://192.168.2.98:5678/wxty.php?id=dfws
-#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/五星体育.png" group-title="上海频道",五星体育
+#EXTINF:-1 tvg-id="stream-58c79831-d21a-4958-a5c3-035150548516" tvg-name="五星体育" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/五星体育.png" group-title="上海频道",五星体育
 http://192.168.2.98:5678/wxty.php?id=wxty
-#EXTINF:-1 tvg-id="上海新闻综合" tvg-name="上海新闻综合" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/上海新闻综合.png" group-title="上海频道",上海新闻综合
+#EXTINF:-1 tvg-id="stream-e465d79a-1c7a-451d-95c9-ba22a0df73f7" tvg-name="上海新闻综合" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/上海新闻综合.png" group-title="上海频道",上海新闻综合
 http://192.168.2.98:5678/wxty.php?id=shxwzh
-#EXTINF:-1 tvg-id="都市频道" tvg-name="都市频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/上海都市.png" group-title="上海频道",上海都市
+#EXTINF:-1 tvg-id="stream-d6c2f855-8904-4b4d-a4d3-43b75c06516a" tvg-name="都市频道" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/上海都市.png" group-title="上海频道",上海都市
 http://192.168.2.98:5678/wxty.php?id=shds
-#EXTINF:-1 tvg-id="上海第一财经" tvg-name="上海第一财经" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/第一财经.png" group-title="上海频道",第一财经
+#EXTINF:-1 tvg-id="stream-ad8bc4cf-520b-4432-a088-091bdc80cfcf" tvg-name="上海第一财经" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/第一财经.png" group-title="上海频道",第一财经
 http://192.168.2.98:5678/wxty.php?id=dycj
-#EXTINF:-1 tvg-id="上海纪实人文" tvg-name="上海纪实人文" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/新纪实.png" group-title="上海频道",上海纪实人文
+#EXTINF:-1 tvg-id="" tvg-name="上海纪实人文" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/新纪实.png" group-title="上海频道",上海纪实人文
 http://192.168.2.98:5678/wxty.php?id=jsrw
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/CN/魔都眼.png" group-title="上海频道",魔都眼
 http://192.168.2.98:5678/wxty.php?id=mdy
