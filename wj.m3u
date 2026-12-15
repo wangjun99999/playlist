@@ -503,36 +503,26 @@ http://192.168.2.98:5678/shtv.php?id=2029
 #EXTINF:-1 tvg-id="stream-c398950b-309c-4d32-bfe1-296a22ef3891" tvg-name="Now爆谷台" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/Now%E7%88%86%E8%B0%B7.png" group-title="香港频道",Now爆谷台
 
 #EXTINF:-1 tvg-id="stream-6bb42d76-a6d8-4a92-8128-cbf44ed20711" tvg-name="天映频道(新加坡)" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/SG/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png" group-title="香港频道",天映频道(新加坡)
-https://cdn.qd.je/163189/typd
+
 #EXTINF:-1 tvg-id="stream-d1d68fce-029c-4ad8-b82d-a48bfa03446c" tvg-name="天映经典(新加坡)" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/SG/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png" group-title="香港频道",天映经典(新加坡)
-https://cdn.qd.je/163189/ccm
+
 #EXTINF:-1 tvg-id="stream-0150af6e-4446-4a9a-bd62-ed08d6d6e9c3" tvg-name="天映频道(马来西亚）" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/SG/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png" group-title="香港频道",天映频道(马来西亚）
 https://cdn.qd.je/163189/typd2
 #EXTINF:-1 tvg-id="stream-23d4b321-9248-4736-8f9f-fac79c2ebb42" tvg-name="天映经典(马来西亚)" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/SG/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png" group-title="香港频道",天映经典(马来西亚)
 https://cdn.qd.je/163189/ccm2
 #EXTINF:-1 tvg-id="stream-2d047310-d371-4654-9713-94f5c108af2b" tvg-name="Now新聞台" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/now%E6%96%B0%E8%81%9E%E5%8F%B0.png" group-title="香港频道",Now新聞台
-https://cdn.qd.je/163189/now
+
 #EXTINF:-1 tvg-id="stream-3ed8ab44-994e-4c96-9c19-d86d19ef2f49" tvg-name="HOY 國際財經台" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/HOY76.png" group-title="香港频道",HOY 國際財經台
 http://192.168.2.98:19925/live/76.m3u8
-https://cdn.qd.je/163189/hoy76
 #EXTINF:-1 tvg-id="stream-9ecfaf1b-ade3-4ba8-b96a-15632c9e76ec" tvg-name="HOY TV" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/HOY77.png" group-title="香港频道",HOY TV
 http://192.168.2.98:19925/live/77.m3u8
-https://cdn.qd.je/163189/hoy
-https://cdn.qd.je/163189/hoy2
 #EXTINF:-1 tvg-id="stream-8eb71ea9-bcca-4586-9d0a-74905f0e00ba" tvg-name="HOY 資訊台" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/HOY78.png" group-title="香港频道",HOY 資訊台
 http://192.168.2.98:19925/live/78.m3u8
-https://cdn.qd.je/163189/hoy78
 #EXTINF:-1 tvg-id="stream-db71bea7-a84a-4448-8692-c8bf03d17db5" tvg-name="RTHKTV 31" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/RTHK31.png" group-title="香港频道",RTHKTV 31
 https://cdn.qd.je/163189/rthk31
 #EXTINF:-1 tvg-id="stream-4556afbe-6699-4a96-9e6e-94777ee5a7c4" tvg-name="RTHKTV 32" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/RTHK32.png" group-title="香港频道",RTHKTV 32
 https://cdn.qd.je/163189/rthk32
 http://168.us.kg/api/32
-#EXTINF:-1 tvg-id="" tvg-name="RTHKTV 33" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/RTHK33.png" group-title="香港频道",RTHKTV 33
-https://rthktv33-vos-live.akamaized.net/Content/HLS/Live/channel(rthk_ch33)/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="RTHKTV 34" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/RTHK34.png" group-title="香港频道",RTHKTV 34
-https://rthktv34-vos-live.akamaized.net/Content/HLS/Live/channel(rthk_ch34)/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="RTHKTV 35" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/RTHK35.png" group-title="香港频道",RTHKTV 35
-https://rthktv35-vos-live.akamaized.net/Content/HLS/Live/channel(rthk_ch35)/index.m3u8
 #EXTINF:-1 tvg-id="stream-cddc2d48-7d06-4dce-81a8-2ea80ab2d34e" tvg-name="TVB功夫台" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/%E5%8A%9F%E5%A4%AB%E5%8F%B0.png" group-title="香港频道",TVB功夫台
 https://cdn.qd.je/163189/yzwx
 #EXTINF:-1 tvg-id="stream-4bb6e4ff-2b55-485c-8d07-59c135aaeb20" tvg-name="TVB星河台" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/HK/TVB%E6%98%9F%E6%B2%B3%E5%8F%B0.png" group-title="香港频道",TVB星河台
@@ -588,29 +578,24 @@ https://cdn.qd.je/163189/fhhk
 
 
 #EXTINF:-1 tvg-id="stream-9fd02034-414a-45ec-81be-4a415266d735" tvg-name="澳視澳門" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E8%A6%96%E6%BE%B3%E9%96%80.png" group-title="澳门频道",澳視澳門 91台
-https://cdn.qd.je/163189/asam
 https://globallive.tdm.com.mo/ch1/ch1.live/chunklist_w465003227.m3u8
 https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E8%A6%96%E8%91%A1%E6%96%87.png" group-title="澳门频道",澳視葡文 92台
 https://globallive.tdm.com.mo/ch2/ch2.live/chunklist_w1225221617.m3u8
 https://live5.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-82f078f5-d0ee-48a0-a505-901231b7a80f" tvg-name="澳門體育" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E9%AB%94%E8%82%B2.png" group-title="澳门频道",澳門體育 93台
-https://cdn.qd.je/163189/amty
 https://globallive.tdm.com.mo/ch4/sport_ch4.live/chunklist_w1477283611.m3u8
 https://live5.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E8%B3%87%E8%A8%8A.png" group-title="澳门频道",澳門資訊 94台
 https://globallive.tdm.com.mo/ch5/info_ch5.live/chunklist_w875711601.m3u8
 https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-83cb8bfe-0a85-497c-84eb-664277e72ecc" tvg-name="澳門綜藝" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80%E7%B6%9C%E8%97%9D.png" group-title="澳门频道",澳門綜藝 95台
-https://cdn.qd.je/163189/amzy
 https://globallive.tdm.com.mo/ch6/hd_ch6.live/chunklist_w1262937909.m3u8
 https://live5.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-9afe359c-8438-4b1f-8f1f-18c461331e04" tvg-name="澳門Macau" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%96%80Macau.png" group-title="澳门频道",澳門Macau 96台
-https://cdn.qd.je/163189/as
 https://globallive.tdm.com.mo/ch3/ch3.live/chunklist_w1207842298.m3u8
 https://live5.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 #EXTINF:-1 tvg-id="stream-e0bfdd5d-0e71-4f60-9b5b-3b451be18c3b" tvg-name="澳門蓮花" tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/MO/%E6%BE%B3%E9%97%A8%E8%8E%B2%E8%8A%B1.png" group-title="澳门频道",澳門蓮花
-https://cdn.qd.je/163189/amlh
 https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=96ad50f9d51e081d42e10519c91a89d3-dc2f27e166cf011b71aab29140d2ccbf&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
 
 
@@ -2383,40 +2368,6 @@ http://192.168.2.98:34701/play?id=UK-Virgin-3&proxy=1
 
 
 
-
-#EXTINF:-1 tvg-id="KCTV" tvg-name="Korean Central Television" tvg-logo="https://koryofront.org/kctv-logo.png" tvg-language="Korean" group-title="朝鲜频道",Korean Central Television
-https://live.koryocdn.org/kctv/index.m3u8
-#EXTINF:-1 tvg-id="SportsTV" tvg-name="Athletic TV" tvg-logo="https://koryofront.org/sports-logo.png" tvg-language="Korean" group-title="朝鲜频道",Athletic TV
-https://live.koryocdn.org/sports/index.m3u8
-#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan Television" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" tvg-language="Korean" group-title="朝鲜频道",Ryongnamsan Television
-https://live.koryocdn.org/ryongnamsan/index.m3u8
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #EXTINF:-1 tvg-id="咪咕体育" tvg-name="咪咕体育" tvg-logo="https://iptv.yang-1989.xyz/logo/咪视界4K.webp" group-title="咪咕体育",咪咕直播4K-1
 http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989
 #EXTINF:-1 tvg-id="咪咕体育" tvg-name="咪咕体育" tvg-logo="https://iptv.yang-1989.xyz/logo/咪视界4K.webp" group-title="咪咕体育",咪咕直播4K-2
@@ -2996,6 +2947,18 @@ http://192.168.2.98:34687/play?id=ziggo-sport-1-nl
 
 
 
+#EXTINF:-1 tvg-id="KCTV" tvg-name="Korean Central Television" tvg-logo="https://koryofront.org/kctv-logo.png" tvg-language="Korean" group-title="朝鲜频道",Korean Central Television
+https://live.koryocdn.org/kctv/index.m3u8
+#EXTINF:-1 tvg-id="SportsTV" tvg-name="Athletic TV" tvg-logo="https://koryofront.org/sports-logo.png" tvg-language="Korean" group-title="朝鲜频道",Athletic TV
+https://live.koryocdn.org/sports/index.m3u8
+#EXTINF:-1 tvg-id="Ryongnamsan" tvg-name="Ryongnamsan Television" tvg-logo="https://koryofront.org/ryongnamsan-logo.png" tvg-language="Korean" group-title="朝鲜频道",Ryongnamsan Television
+https://live.koryocdn.org/ryongnamsan/index.m3u8
+
+
+
+
+
+
 
 
 
@@ -3144,265 +3107,266 @@ https://backup.760515.xyz/playlist/YTN2-playlist.m3u8
 
 # === 地上デジタル ===
 
-#EXTINF:-1 group-title="日本频道" tvg-id="NHK東京・総合_jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHK G
+#EXTINF:-1 group-title="日本频道" tvg-id="NHK東京・総合_jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHK G [地上デジタル]
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 
-#EXTINF:-1 group-title="日本频道" tvg-id="NHK東京・教育_jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E
+#EXTINF:-1 group-title="日本频道" tvg-id="NHK東京・教育_jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E [地上デジタル]
 http://203.156.125.132:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="日本テレビ_jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
+#EXTINF:-1 group-title="日本频道" tvg-id="日本テレビ_jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV [地上デジタル]
 http://203.156.125.132:5002/hdgd03.m3u8?token=guoziyun&gid=hdgd03&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="テレビ朝日_jp" tvg-name="TV Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi.png",TV Asahi
+#EXTINF:-1 group-title="日本频道" tvg-id="テレビ朝日_jp" tvg-name="TV Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_asahi.png",TV Asahi [地上デジタル]
 http://203.156.125.132:5002/hdgd06.m3u8?token=guoziyun&gid=hdgd06&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="TBS_jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
+#EXTINF:-1 group-title="日本频道" tvg-id="TBS_jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS [地上デジタル]
 http://203.156.125.132:5002/hdgd04.m3u8?token=guoziyun&gid=hdgd04&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="テレ東_jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
+#EXTINF:-1 group-title="日本频道" tvg-id="テレ東_jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo [地上デジタル]
 http://203.156.125.132:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="フジテレビ_jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
+#EXTINF:-1 group-title="日本频道" tvg-id="フジテレビ_jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV [地上デジタル]
 http://203.156.125.132:5002/hdgd05.m3u8?token=guoziyun&gid=hdgd05&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="TOKYO・MX_jp" tvg-name="TOKYO MX1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tokyo_mx1.png",TOKYO MX1
+#EXTINF:-1 group-title="日本频道" tvg-id="TOKYO・MX_jp" tvg-name="TOKYO MX1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tokyo_mx1.png",TOKYO MX1 [地上デジタル]
 http://203.156.125.132:5002/hdgd08.m3u8?token=guoziyun&gid=hdgd08&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="NHK大阪・総合_jp" tvg-name="NHK G Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g_osaka.png",NHK G Osaka
+#EXTINF:-1 group-title="日本频道" tvg-id="NHK大阪・総合_jp" tvg-name="NHK G Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g_osaka.png",NHK G Osaka [地上デジタル]
 http://203.156.125.132:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="サンテレビ_jp" tvg-name="SUN" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sun.png",SUN
+#EXTINF:-1 group-title="日本频道" tvg-id="サンテレビ_jp" tvg-name="SUN" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sun.png",SUN [地上デジタル]
 http://203.156.125.132:5002/gx07.m3u8?token=guoziyun&gid=gx07&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="毎日テレビ_jp" tvg-name="MBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mbs.png",MBS
+#EXTINF:-1 group-title="日本频道" tvg-id="毎日テレビ_jp" tvg-name="MBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mbs.png",MBS [地上デジタル]
 http://203.156.125.132:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="ABCテレビ_jp" tvg-name="ABC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/abc.png",ABC
+#EXTINF:-1 group-title="日本频道" tvg-id="ABCテレビ_jp" tvg-name="ABC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/abc.png",ABC [地上デジタル]
 http://203.156.125.132:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="テレビ大阪_jp" tvg-name="TV Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_osaka.png",TV Osaka
+#EXTINF:-1 group-title="日本频道" tvg-id="テレビ大阪_jp" tvg-name="TV Osaka" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_osaka.png",TV Osaka [地上デジタル]
 http://203.156.125.132:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="関西テレビ_jp" tvg-name="Kansai TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kansai_tv.png",Kansai TV
+#EXTINF:-1 group-title="日本频道" tvg-id="関西テレビ_jp" tvg-name="Kansai TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kansai_tv.png",Kansai TV [地上デジタル]
 http://203.156.125.132:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="読売テレビ_jp" tvg-name="ytv" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ytv.png",ytv
+#EXTINF:-1 group-title="日本频道" tvg-id="読売テレビ_jp" tvg-name="ytv" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ytv.png",ytv [地上デジタル]
 http://203.156.125.132:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying
 
 # === BS放送 ===
 
-#EXTINF:-1 group-title="日本频道" tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs.png",NHK BS
+#EXTINF:-1 group-title="日本频道" tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs.png",NHK BS [BS放送]
 http://203.156.125.132:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="BS日テレ_jp" tvg-name="BS NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_ntv.png",BS NTV
+#EXTINF:-1 group-title="日本频道" tvg-id="BS日テレ_jp" tvg-name="BS NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_ntv.png",BS NTV [BS放送]
 http://203.156.125.132:5002/bs02.m3u8?token=guoziyun&gid=bs02&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="BS朝日_jp" tvg-name="BS Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_asahi.png",BS Asahi
+#EXTINF:-1 group-title="日本频道" tvg-id="BS朝日_jp" tvg-name="BS Asahi" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_asahi.png",BS Asahi [BS放送]
 http://203.156.125.132:5002/bs03.m3u8?token=guoziyun&gid=bs03&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="BS-TBS_jp" tvg-name="BS TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tbs.png",BS TBS
+#EXTINF:-1 group-title="日本频道" tvg-id="BS-TBS_jp" tvg-name="BS TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tbs.png",BS TBS [BS放送]
 http://203.156.125.132:5002/bs04.m3u8?token=guoziyun&gid=bs04&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="BSテレ東_jp" tvg-name="BS TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tv_tokyo.png",BS TV Tokyo
+#EXTINF:-1 group-title="日本频道" tvg-id="BSテレ東_jp" tvg-name="BS TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_tv_tokyo.png",BS TV Tokyo [BS放送]
 http://203.156.125.132:5002/bs05.m3u8?token=guoziyun&gid=bs05&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="BSフジ_jp" tvg-name="BS Fuji" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_fuji.png",BS Fuji
+#EXTINF:-1 group-title="日本频道" tvg-id="BSフジ_jp" tvg-name="BS Fuji" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_fuji.png",BS Fuji [BS放送]
 http://203.156.125.132:5002/bs06.m3u8?token=guoziyun&gid=bs06&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="J-COM-BS_jp" tvg-name="JCOM BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jcom_bs.png",JCOM BS
+#EXTINF:-1 group-title="日本频道" tvg-id="J-COM-BS_jp" tvg-name="JCOM BS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jcom_bs.png",JCOM BS [BS放送]
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs31
 
-#EXTINF:-1 group-title="日本频道" tvg-id="NHKBSP4K.jp" tvg-name="NHK BS4K" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs4k.png",NHK BS4K
+#EXTINF:-1 group-title="日本频道" tvg-id="NHKBSP4K.jp" tvg-name="NHK BS4K" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_bs4k.png",NHK BS4K [BS放送]
 http://203.156.125.132:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime [BS放送]
 http://203.156.125.132:5002/bs12.m3u8?token=guoziyun&gid=bs12&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live [BS放送]
 http://203.156.125.132:5002/bs20.m3u8?token=guoziyun&gid=bs20&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema [BS放送]
 http://203.156.125.132:5002/bs07.m3u8?token=guoziyun&gid=bs07&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium [BS放送]
 http://203.156.125.132:5002/bs08.m3u8?token=guoziyun&gid=bs08&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="rch_46" tvg-name="Fishing Vision" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fishing_vision.png",Fishing Vision
+#EXTINF:-1 group-title="日本频道" tvg-id="rch_46" tvg-name="Fishing Vision" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fishing_vision.png",Fishing Vision [BS放送]
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs25
 
-#EXTINF:-1 group-title="日本频道" tvg-id="rch_45" tvg-name="Weather News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/weather_news.png",Weather News
+#EXTINF:-1 group-title="日本频道" tvg-id="rch_45" tvg-name="Weather News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/weather_news.png",Weather News [BS放送]
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 
 # === CS放送 ===
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.572" tvg-name="TBS News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_news.png",TBS News
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.572" tvg-name="TBS News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs_news.png",TBS News [CS放送]
 http://203.156.125.132:5002/cs11.m3u8?token=guoziyun&gid=cs11&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.565" tvg-name="BBC News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bbc_news.png",BBC News
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.565" tvg-name="BBC News" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bbc_news.png",BBC News [CS放送]
 http://203.156.125.132:5002/cs15.m3u8?token=guoziyun&gid=cs15&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.566" tvg-name="CNNj" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cnnj.png",CNNj
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.566" tvg-name="CNNj" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cnnj.png",CNNj [CS放送]
 http://203.156.125.132:5002/cs16.m3u8?token=guoziyun&gid=cs16&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png",NHK World-Japan
+#EXTINF:-1 group-title="日本频道" tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_world_japan.png",NHK World-Japan [CS放送]
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.688" tvg-name="Green Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/green_channel.png",Green Channel
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.688" tvg-name="Green Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/green_channel.png",Green Channel [CS放送]
 http://203.156.125.132:5002/bs14.m3u8?token=guoziyun&gid=bs14&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.603" tvg-name="JSport 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_1.png",JSport 1
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.603" tvg-name="JSport 1" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_1.png",JSport 1 [CS放送]
 http://203.156.125.132:5002/bs18.m3u8?token=guoziyun&gid=bs18&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.604" tvg-name="JSport 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_2.png",JSport 2
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.604" tvg-name="JSport 2" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_2.png",JSport 2 [CS放送]
 http://203.156.125.132:5002/bs19.m3u8?token=guoziyun&gid=bs19&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.606" tvg-name="JSport 3" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_3.png",JSport 3
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.606" tvg-name="JSport 3" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_3.png",JSport 3 [CS放送]
 http://203.156.125.132:5002/bs21.m3u8?token=guoziyun&gid=bs21&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.605" tvg-name="JSport 4" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_4.png",JSport 4
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.605" tvg-name="JSport 4" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jsport_4.png",JSport 4 [CS放送]
 http://203.156.125.132:5002/bs22.m3u8?token=guoziyun&gid=bs22&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="rch_49" tvg-name="Sky A" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sky_a.png",Sky A
+#EXTINF:-1 group-title="日本频道" tvg-id="rch_49" tvg-name="Sky A" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/sky_a.png",Sky A [CS放送]
 http://203.156.125.132:5002/cs01.m3u8?token=guoziyun&gid=cs01&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="rch_51" tvg-name="Gaora Sports" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gaora_sports.png",Gaora Sports
+#EXTINF:-1 group-title="日本频道" tvg-id="rch_51" tvg-name="Gaora Sports" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/gaora_sports.png",Gaora Sports [CS放送]
 http://203.156.125.132:5002/cs17.m3u8?token=guoziyun&gid=cs17&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.608" tvg-name="Nittele G+" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nittele_g.png",Nittele G+
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.608" tvg-name="Nittele G+" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nittele_g.png",Nittele G+ [CS放送]
 http://203.156.125.132:5002/cs02.m3u8?token=guoziyun&gid=cs02&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="rch_75" tvg-name="Golf Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/golf_network.png",Golf Network
+#EXTINF:-1 group-title="日本频道" tvg-id="rch_75" tvg-name="Golf Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/golf_network.png",Golf Network [CS放送]
 http://203.156.125.132:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.629" tvg-name="Toei Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/toei_channel.png",Toei Channel
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.629" tvg-name="Toei Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/toei_channel.png",Toei Channel [CS放送]
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs27
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.628" tvg-name="Eisei Gekijo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/eisei_gekijo.png",Eisei Gekijo
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.628" tvg-name="Eisei Gekijo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/eisei_gekijo.png",Eisei Gekijo [CS放送]
 http://203.156.125.132:5002/cs22.m3u8?token=guoziyun&gid=cs22&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus [CS放送]
 http://203.156.125.132:5002/cs14.m3u8?token=guoziyun&gid=cs14&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.634" tvg-name="Nihon Eiga Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nihon_eiga_senmon.png",Nihon Eiga Senmon
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.634" tvg-name="Nihon Eiga Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nihon_eiga_senmon.png",Nihon Eiga Senmon [CS放送]
 http://203.156.125.132:5002/bs23.m3u8?token=guoziyun&gid=bs23&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.662" tvg-name="Jidaigeki Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jidaigeki_senmon.png",Jidaigeki Senmon
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.662" tvg-name="Jidaigeki Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/jidaigeki_senmon.png",Jidaigeki Senmon [CS放送]
 http://203.156.125.132:5002/cs04.m3u8?token=guoziyun&gid=cs04&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.660" tvg-name="Family Gekijyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/family_gekijyo.png",Family Gekijyo
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.660" tvg-name="Family Gekijyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/family_gekijyo.png",Family Gekijyo [CS放送]
 http://203.156.125.132:5002/cs20.m3u8?token=guoziyun&gid=cs20&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.661" tvg-name="Home Drama Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/home_drama_channel.png",Home Drama Channel
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.661" tvg-name="Home Drama Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/home_drama_channel.png",Home Drama Channel [CS放送]
 http://203.156.125.132:5002/cs05.m3u8?token=guoziyun&gid=cs05&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.664" tvg-name="Channel Ginga" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/channel_ginga.png",Channel Ginga
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.664" tvg-name="Channel Ginga" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/channel_ginga.png",Channel Ginga [CS放送]
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs29
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.613" tvg-name="Fuji TV NEXT" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_next.png",Fuji TV NEXT
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.613" tvg-name="Fuji TV NEXT" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv_next.png",Fuji TV NEXT [CS放送]
 http://203.156.125.132:5002/cs26.m3u8?token=guoziyun&gid=cs26&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.654" tvg-name="LaLa TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/lala_tv.png",LaLa TV
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.654" tvg-name="LaLa TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/lala_tv.png",LaLa TV [CS放送]
 http://203.156.125.132:5002/cs19.m3u8?token=guoziyun&gid=cs19&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.670" tvg-name="Animax" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animax.png",Animax
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.670" tvg-name="Animax" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animax.png",Animax [CS放送]
 http://203.156.125.132:5002/bs15.m3u8?token=guoziyun&gid=bs15&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.620" tvg-name="Disney Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_channel.png",Disney Channel
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.620" tvg-name="Disney Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_channel.png",Disney Channel [CS放送]
 http://203.156.125.132:5002/bs24.m3u8?token=guoziyun&gid=bs24&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.669" tvg-name="Kids Staton" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kids_staton.png",Kids Staton
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.669" tvg-name="Kids Staton" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kids_staton.png",Kids Staton [CS放送]
 http://203.156.125.132:5002/cs07.m3u8?token=guoziyun&gid=cs07&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.668" tvg-name="Cartoon Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cartoon_network.png",Cartoon Network
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.668" tvg-name="Cartoon Network" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/cartoon_network.png",Cartoon Network [CS放送]
 http://203.156.125.132:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.672" tvg-name="Disney Junior" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_junior.png",Disney Junior
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.672" tvg-name="Disney Junior" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/disney_junior.png",Disney Junior [CS放送]
 http://203.156.125.132:5002/cs23.m3u8?token=guoziyun&gid=cs23&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="TAKARAZUKASKYSTAGE.jp" tvg-name="Takarazuka Sky Stage" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/takarazuka_sky_stage.png",Takarazuka Sky Stage
+#EXTINF:-1 group-title="日本频道" tvg-id="TAKARAZUKASKYSTAGE.jp" tvg-name="Takarazuka Sky Stage" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/takarazuka_sky_stage.png",Takarazuka Sky Stage [CS放送]
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs28
 
-#EXTINF:-1 group-title="日本频道" tvg-id="スペースシャワーTV_jp" tvg-name="Space Shower TV (HD)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/space_shower_tv.png",Space Shower TV (HD)
+#EXTINF:-1 group-title="日本频道" tvg-id="スペースシャワーTV_jp" tvg-name="Space Shower TV (HD)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/space_shower_tv.png",Space Shower TV (HD) [CS放送]
 http://203.156.125.132:5002/bs26.m3u8?token=guoziyun&gid=bs26&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.640" tvg-name="MTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mtv.png",MTV
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.640" tvg-name="MTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mtv.png",MTV [CS放送]
 http://203.156.125.132:5002/cs18.m3u8?token=guoziyun&gid=cs18&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="rch_85" tvg-name="Kayo Pops" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kayo_pops.png",Kayo Pops
+#EXTINF:-1 group-title="日本频道" tvg-id="rch_85" tvg-name="Kayo Pops" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/kayo_pops.png",Kayo Pops [CS放送]
 http://203.156.125.132:5002/cs13.m3u8?token=guoziyun&gid=cs13&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.639" tvg-name="Music Japan TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_japan_tv.png",Music Japan TV
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.639" tvg-name="Music Japan TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/music_japan_tv.png",Music Japan TV [CS放送]
 http://203.156.125.132:5002/cs06.m3u8?token=guoziyun&gid=cs06&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.676" tvg-name="Discovery Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/discovery_channel.png",Discovery Channel
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.676" tvg-name="Discovery Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/discovery_channel.png",Discovery Channel [CS放送]
 http://203.156.125.132:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.677" tvg-name="Animal Planet" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animal_planet.png",Animal Planet
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.677" tvg-name="Animal Planet" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/animal_planet.png",Animal Planet [CS放送]
 http://203.156.125.132:5002/cs24.m3u8?token=guoziyun&gid=cs24&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="rch_43" tvg-name="History" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/history.png",History
+#EXTINF:-1 group-title="日本频道" tvg-id="rch_43" tvg-name="History" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/history.png",History [CS放送]
 http://203.156.125.132:5002/cs09.m3u8?token=guoziyun&gid=cs09&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.675" tvg-name="National Geographic Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/national_geographic_japan.png",National Geographic Japan
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.675" tvg-name="National Geographic Japan" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/national_geographic_japan.png",National Geographic Japan [CS放送]
 http://203.156.125.132:5002/cs10.m3u8?token=guoziyun&gid=cs10&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.544" tvg-name="Tabi Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tabi_channel.png",Tabi Channel
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.544" tvg-name="Tabi Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tabi_channel.png",Tabi Channel [CS放送]
 http://203.156.125.132:5002/cs12.m3u8?token=guoziyun&gid=cs12&channel=zhongying
 
-#EXTINF:-1 group-title="日本频道" tvg-id="CH.659" tvg-name="Mondo TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mondo_tv.png",Mondo TV
+#EXTINF:-1 group-title="日本频道" tvg-id="CH.659" tvg-name="Mondo TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/mondo_tv.png",Mondo TV [CS放送]
 http://203.156.125.132:5002/cs21.m3u8?token=guoziyun&gid=cs21&channel=zhongying
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/camng/channel_logo",キャンプ・アウトドア
+
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/camng/channel_logo",キャンプ・アウトドア [Fastv]
 https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/bgolf/channel_logo",GOLF LIFE
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/bgolf/channel_logo",GOLF LIFE [Fastv]
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/recip/channel_logo",観るたび
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/recip/channel_logo",観るたび [Fastv]
 https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/travl/channel_logo",今日のごはんなに?
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/travl/channel_logo",今日のごはんなに? [Fastv]
 https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/pett1/channel_logo",ペットTV
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/pett1/channel_logo",ペットTV [Fastv]
 https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/tokai/channel_logo",東海ロキポ
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/tokai/channel_logo",東海ロキポ [Fastv]
 https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/hokkaido/channel_logo",丸ごと北海道
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/hokkaido/channel_logo",丸ごと北海道 [Fastv]
 https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/snyon/channel_logo",FASHIONPLUS
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/snyon/channel_logo",FASHIONPLUS [Fastv]
 https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/jpthp/channel_logo",ぴあ落語ざんまい
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/jpthp/channel_logo",ぴあ落語ざんまい [Fastv]
 https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/news1/channel_logo",丸ごと九州
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/news1/channel_logo",丸ごと九州 [Fastv]
 https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/entns/channel_logo",エンタメニュース
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/entns/channel_logo",エンタメニュース [Fastv]
 https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/busns/channel_logo",ビジネス・プレミアム
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/busns/channel_logo",ビジネス・プレミアム [Fastv]
 https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/asdrm/channel_logo",エンタメ・アジア
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/asdrm/channel_logo",エンタメ・アジア [Fastv]
 https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/comdy/channel_logo",LeminoTV
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/comdy/channel_logo",LeminoTV [Fastv]
 https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/samri/channel_logo",時代劇
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/samri/channel_logo",時代劇 [Fastv]
 https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/kids/channel_logo",アニメ
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/kids/channel_logo",アニメ [Fastv]
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/krdrm/channel_logo",韓流
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/krdrm/channel_logo",韓流 [Fastv]
 https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
 
-#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/goshogi/channel_logo",囲碁・将棋
+#EXTINF:-1 group-title="日本频道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/goshogi/channel_logo",囲碁・将棋 [Fastv]
 https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
 
 
@@ -3481,387 +3445,6 @@ https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
 
 
 
-
-
-
-
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=94472526cc92471493d46543faefadda:36658f2faa1f09f206a2f448ac653e2d
-#EXTINF:-1 tvg-id="preview" tvg-logo="https://poster.starhubgo.com/Linear_channels2/101_1920x1080_HTV.png" group-title="新加坡",Preview Channel
-http://192.168.2.98:9282/preview
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f8c6b1144723408ca3635040b159d5d1:127040955c9dc320212f110d31f7aac9
-#EXTINF:-1 tvg-id="hubecity" tvg-logo="https://poster.starhubgo.com/Linear_channels2/111_1920x1080_HTV.png" group-title="新加坡",Hub E City
-http://192.168.2.98:9282/hubecity
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d05e49ef06764933b441934b0df7afd7:28f08dc6b642be5bf24651671f73e11b
-#EXTINF:-1 tvg-id="abcaustralia" tvg-logo="https://poster.starhubgo.com/Linear_channels2/447_1920x1080_HTV.png" group-title="新加坡",ABC Australia
-http://192.168.2.98:9282/abcaustralia
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=80f9916eda094579a6f1efa06d4db70c:bee68b19d59a1f5d8e44ef26e2e838c5
-#EXTINF:-1 tvg-id="cctv4" tvg-logo="https://poster.starhubgo.com/Linear_channels2/801_1920x1080_HTV.png" group-title="新加坡",CCTV4
-http://192.168.2.98:9282/cctv4
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=10c3f073b366422bb1172644d6329e29:083a46fc38413da1aeccb36f815b31f1
-#EXTINF:-1 tvg-id="phoenixchinese" tvg-logo="https://poster.starhubgo.com/Linear_channels2/805_1920x1080_HTV.png" group-title="新加坡",Phoenix Chinese Channel
-http://192.168.2.98:9282/phoenixchinese
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=62057e40fcd64088a7fb8ae537047af2:1a0c2df99e5048484b35835e9fcd7a0d
-#EXTINF:-1 tvg-id="nhkworld" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png" group-title="新加坡",NHK World
-http://192.168.2.98:9282/nhkworld
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ebda46a0c57e4328bb81200709446b41:48f03c03ac2f800aea4b8b1a437bb083
-#EXTINF:-1 tvg-id="kbsworld" tvg-logo="https://poster.starhubgo.com/Linear_channels2/815_1920x1080_HTV.png" group-title="新加坡",KBS World
-http://192.168.2.98:9282/kbsworld
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f21120153ab14180af9e3cc521ef3e0c:20cbfbe7200a7c173499247833a35d4b
-#EXTINF:-1 tvg-id="arirang" tvg-logo="https://poster.starhubgo.com/Linear_channels2/817_1920x1080_HTV.png" group-title="新加坡",Arirang
-http://192.168.2.98:9282/arirang
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8446bf3c61cb46e48efeb9303c98f651:274c6891982e220669ef82c1f6c1bde7
-#EXTINF:-1 tvg-id="hubecity825" tvg-logo="https://poster.starhubgo.com/Linear_channels2/825_1920x1080_HTV.png" group-title="新加坡",Hub E City (825)
-http://192.168.2.98:9282/hubecity825
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7e1a45d20894a8aaaf23eaef58eb66c:c95d228c3a7a396b6cb84646359af262
-#EXTINF:-1 tvg-id="tvbsasia" tvg-logo="https://poster.starhubgo.com/Linear_channels2/828_1920x1080_HTV.png" group-title="新加坡",TVBS Asia
-http://192.168.2.98:9282/tvbsasia
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc39dc63f3e84bceb6c5a59b058a5349:d0b825d0aeb64f1d4e4dba32ef2d907c
-#EXTINF:-1 tvg-id="dragontv" tvg-logo="https://poster.starhubgo.com/Linear_channels2/832_1920x1080_HTV.png" group-title="新加坡",Dragon TV
-http://192.168.2.98:9282/dragontv
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5fb01414e3464af4a2683cf7847a2ab0:4faf90b7e72e099c871558754f23fa3a
-#EXTINF:-1 tvg-id="anc" tvg-logo="https://poster.starhubgo.com/Linear_channels2/143_1920x1080_HTV.png" group-title="新加坡",ANC
-http://192.168.2.98:9282/anc
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ab3236dbe1be474983feeaddc16be232:1a9c9159b431050742eabe21e37d12af
-#EXTINF:-1 tvg-id="dw" tvg-logo="https://poster.starhubgo.com/Linear_channels2/153_1920x1080_HTV.png" group-title="新加坡",DW English
-http://192.168.2.98:9282/dw
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1bfc3a60371f47dfbf91589716bc4976:c4da05d94f2ee2c073cb093ab07d1215
-#EXTINF:-1 tvg-id="bbcnews" tvg-logo="https://poster.starhubgo.com/Linear_channels2/701_1920x1080_HTV.png" group-title="新加坡",BBC News
-http://192.168.2.98:9282/bbcnews
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f07ee8c54c2346b9a55658ba2253e1bb:2afdbfa34b08414399fb75562313a31e
-#EXTINF:-1 tvg-id="foxnews" tvg-logo="https://poster.starhubgo.com/Linear_channels2/702_1920x1080_HTV.png" group-title="新加坡",Fox News Channel
-http://192.168.2.98:9282/foxnews
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d397ab72f1e44b3abea34e879511cdad:e4a449c98410d136b21ddef7f58c5a6d
-#EXTINF:-1 tvg-id="skynews" tvg-logo="https://poster.starhubgo.com/Linear_channels2/703_1920x1080_HTV.png" group-title="新加坡",Sky News
-http://192.168.2.98:9282/skynews
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a949912200ee45efb2f30d3260eb4eb1:d9ea6196758f70ad84123906b5fa218c
-#EXTINF:-1 tvg-id="euronews" tvg-logo="https://poster.starhubgo.com/Linear_channels2/704_1920x1080_HTV.png" group-title="新加坡",Euronews
-http://192.168.2.98:9282/euronews
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8411ae48e2d940089011964dd57a4a39:b20405dd1280c2c999d2e630a1f54187
-#EXTINF:-1 tvg-id="cnbc" tvg-logo="https://poster.starhubgo.com/Linear_channels2/707_1920x1080_HTV.png" group-title="新加坡",CNBC
-http://192.168.2.98:9282/cnbc
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3990d086ffa1431897ec0df4b62b7a9c:f132946dc762434007bcf0abe4df9064
-#EXTINF:-1 tvg-id="bloomberg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/708_1920x1080_HTV.png" group-title="新加坡",Bloomberg Television
-http://192.168.2.98:9282/bloomberg
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=88dccf3f4ba540348a9e8d159d448484:5f87122f3582d54f44f7f8915e7f065c
-#EXTINF:-1 tvg-id="cnn" tvg-logo="https://poster.starhubgo.com/Linear_channels2/711_1920x1080_HTV.png" group-title="新加坡",CNN International
-http://192.168.2.98:9282/cnn
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14d5c64d3c8f464ea33d4ddee66ee13c:e515502bedb70262ea62e87d48e24f9c
-#EXTINF:-1 tvg-id="cgtn" tvg-logo="https://poster.starhubgo.com/Linear_channels2/722_1920x1080_HTV.png" group-title="新加坡",CGTN
-http://192.168.2.98:9282/cgtn
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1c5e648fc2a64499a9f5c112dc66a9c2:5fba156eab1ed43bbe1ca86018145e9d
-#EXTINF:-1 tvg-id="france24" tvg-logo="https://poster.starhubgo.com/Linear_channels2/724_1920x1080_HTV.png" group-title="新加坡",France 24
-http://192.168.2.98:9282/france24
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7cfb0befbe3e463b98b9e76e24be8111:6618e3ba4af28955d3312ac9f2ba03e1
-#EXTINF:-1 tvg-id="phoenixinfonews" tvg-logo="https://poster.starhubgo.com/Linear_channels2/806_1920x1080_HTV.png" group-title="新加坡",Phoenix InfoNews Channel
-http://192.168.2.98:9282/phoenixinfonews
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=db1ba248b9e442df918b9a536cda8886:0ab81d2fa6281223a98528c2359be10e
-#EXTINF:-1 tvg-id="tvbsnews" tvg-logo="https://poster.starhubgo.com/Linear_channels2/808_1920x1080_HTV.png" group-title="新加坡",TVBS News
-http://192.168.2.98:9282/tvbsnews
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42a10a01419642de97ee025db907fccd:04173eabe97faf32a1697878f5bdb156
-#EXTINF:-1 tvg-id="hubsports1" tvg-logo="https://poster.starhubgo.com/Linear_channels2/201_1920x1080_HTV.png" group-title="新加坡",Hub Sports 1
-http://192.168.2.98:9282/hubsports1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fd72f19fac0c441b808996ea993d06d2:8f0be65b978ef60062b4c7dabb226a1d
-#EXTINF:-1 tvg-id="hubsports2" tvg-logo="https://poster.starhubgo.com/Linear_channels2/202_1920x1080_HTV.png" group-title="新加坡",Hub Sports 2
-http://192.168.2.98:9282/hubsports2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6cfb926f22184132a35ebf76f19595f1:ef9c426de14abc376edc1656c47875e6
-#EXTINF:-1 tvg-id="hubsports3" tvg-logo="https://poster.starhubgo.com/Linear_channels2/203_1920x1080_HTV.png" group-title="新加坡",Hub Sports 3
-http://192.168.2.98:9282/hubsports3
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9a29d4f3b6e540b3aa2f36927c01b6f4:57b670b45b5cb453a9f48fa975b702c1
-#EXTINF:-1 tvg-id="hubsports4" tvg-logo="https://poster.starhubgo.com/Linear_channels2/204_1920x1080_HTV.png" group-title="新加坡",Hub Sports 4
-http://192.168.2.98:9282/hubsports4
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14d1d427e8144c7b80cd5a8a6b9aa5e3:b3992507b4df8956717e3d5d798b7ab0
-#EXTINF:-1 tvg-id="hubsports5" tvg-logo="https://poster.starhubgo.com/Linear_channels2/205_1920x1080_HTV.png" group-title="新加坡",Hub Sports 5
-http://192.168.2.98:9282/hubsports5
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0bed9555084b4eaa9bfea62c3ca52871:ccac45f8beaf3eb8aafbd934d1791584
-#EXTINF:-1 tvg-id="hubsports6" tvg-logo="https://poster.starhubgo.com/Linear_channels2/206_1920x1080_HTV.png" group-title="新加坡",Hub Sports 6
-http://192.168.2.98:9282/hubsports6
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=16f39f24603a4b9ea70fa22d91f55d29:bab7601e930f1d08ccfa005548dbbace
-#EXTINF:-1 tvg-id="hubsports7" tvg-logo="https://poster.starhubgo.com/Linear_channels2/207_1920x1080_HTV.png" group-title="新加坡",Hub Sports 7
-http://192.168.2.98:9282/hubsports7
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=760126fc9c2640f8b32e647c0f43fa09:f139ce2dd6ebe611388fa8e175e99baf
-#EXTINF:-1 tvg-id="Hub.Sports.8.HD.sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/207_1920x1080_HTV.png" group-title="新加坡",Hub Sports 8
-http://192.168.2.98:9282/hubsports8
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a9b08ce3328f467dac1c6ff03b4cf358:499e104ca0c44ebc78d601094001cd67
-#EXTINF:-1 tvg-id="spotv" tvg-logo="https://poster.starhubgo.com/Linear_channels2/209_1920x1080_HTV.png" group-title="新加坡",SPOTV
-http://192.168.2.98:9282/spotv
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a3fab992070540f69551d9497a1499ab:6c48e33896b10978099f81ca0b454aff
-#EXTINF:-1 tvg-id="spotv2" tvg-logo="https://poster.starhubgo.com/Linear_channels2/210_1920x1080_HTV.png" group-title="新加坡",SPOTV 2
-http://192.168.2.98:9282/spotv2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e9a4d58a8bb48019ec1589df652dd2b:8b1ba8fdf2c1a141322cd18564973bd4
-#EXTINF:-1 tvg-id="bein2" tvg-logo="https://poster.starhubgo.com/Linear_channels2/211_1920x1080_HTV.png" group-title="新加坡",beIN Sports 2
-http://192.168.2.98:9282/bein2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4c4b013320654277a19df8f14b80b6c5:4751e8a9d798c2a1e1c581f179771f48
-#EXTINF:-1 tvg-id="bein1" tvg-logo="https://poster.starhubgo.com/Linear_channels2/213_1920x1080_HTV.png" group-title="新加坡",beIN Sports 1
-http://192.168.2.98:9282/bein1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f8b328f4b7bd4ac5966f8a7d434536b7:9354e572eaedf7b9481cbe30776ae781
-#EXTINF:-1 tvg-id="bein3" tvg-logo="https://poster.starhubgo.com/Linear_channels2/214_1920x1080_HTV.png" group-title="新加坡",beIN Sports 3
-http://192.168.2.98:9282/bein3
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b6addeb1135a4279b917e35c26d5b0f5:7f5599f34b2a49e23f98045a5a0f512a
-#EXTINF:-1 tvg-id="beIN.SPORTS.4.(HD).sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/215_1920x1080_HTV.png" group-title="新加坡",beIN Sports 4
-http://192.168.2.98:9282/bein4
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7f8252e59f9b439cb89cb8628ced2443:4faba8fd3d200f9825dc29ca98d97e33
-#EXTINF:-1 tvg-id="beIN.SPORTS.5.(HD).sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/216_1920x1080_HTV.png" group-title="新加坡",beIN Sports 5
-http://192.168.2.98:9282/bein5
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9df2aa9c4974ed3bbf0730defad68fe:0cac792b5d5ef9ffb24e324a52c3da0b
-#EXTINF:-1 tvg-id="hubpremier1" tvg-logo="https://poster.starhubgo.com/Linear_channels2/221_1920x1080_HTV.png" group-title="新加坡",Hub Premier 1
-http://192.168.2.98:9282/hubpremier1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=17e9c5d34f514dd3bce90fcc7deaeaa6:ab86716fe05961647a3713243e95dcd2
-#EXTINF:-1 tvg-id="hubpremier2" tvg-logo="https://poster.starhubgo.com/Linear_channels2/222_1920x1080_HTV.png" group-title="新加坡",Hub Premier 2
-http://192.168.2.98:9282/hubpremier2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d02ff184351548eea3981c38b6f48d9b:42d56d760c19c180ceaf2e7ef512e5be
-#EXTINF:-1 tvg-id="hubpremier3" tvg-logo="https://poster.starhubgo.com/Linear_channels2/223_1920x1080_HTV.png" group-title="新加坡",Hub Premier 3
-http://192.168.2.98:9282/hubpremier3
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=624bceaf2e78422c8ee1b8f31c638fb4:5223fbfd77b228f2f01e20358972850b
-#EXTINF:-1 tvg-id="hubpremier4" tvg-logo="https://poster.starhubgo.com/Linear_channels2/224_1920x1080_HTV.png" group-title="新加坡",Hub Premier 4
-http://192.168.2.98:9282/hubpremier4
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=549415570a894df19a2aaa524d035bb6:8cd102efa9e4feeb98b62b1e8b1f10a4
-#EXTINF:-1 tvg-id="hubpremier5" tvg-logo="https://poster.starhubgo.com/Linear_channels2/225_1920x1080_HTV.png" group-title="新加坡",Hub Premier 5
-http://192.168.2.98:9282/hubpremier5
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ecd1e866cc4e4bb1a230dda645081865:edaf41fe7af1249eef03bfac6e9ab632
-#EXTINF:-1 tvg-id="hubpremier6" tvg-logo="https://poster.starhubgo.com/Linear_channels2/226_1920x1080_HTV.png" group-title="新加坡",Hub Premier 6
-http://192.168.2.98:9282/hubpremier6
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2b9c09ade79141e39e25f18da05bee00:f805cca7aab475afeb9b55251e0f4302
-#EXTINF:-1 tvg-id="fashiontv" tvg-logo="https://poster.starhubgo.com/Linear_channels2/443_1920x1080_HTV.png" group-title="新加坡",FashionTV
-http://192.168.2.98:9282/fashiontv
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=05e817347131436ab754a7367ab7cbf4:d50056adfc6ee86e7dfa2ccf0b8b9872
-#EXTINF:-1 tvg-id="rockentertainment" tvg-logo="https://poster.starhubgo.com/Linear_channels2/509_1920x1080_HTV.png" group-title="新加坡",ROCK Entertainment
-http://192.168.2.98:9282/rockentertainment
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2f45dc24e46048a0981d7a4bc7127177:4db68809e6795408417128abbb32dba0
-#EXTINF:-1 tvg-id="axn" tvg-logo="https://poster.starhubgo.com/Linear_channels2/511_1920x1080_HTV.png" group-title="新加坡",AXN
-http://192.168.2.98:9282/axn
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e5ae9e1d0b554bc4b8021295f14338a0:ea2edb22dd0f9dc530db7573f6480e9c
-#EXTINF:-1 tvg-id="lifetime" tvg-logo="https://poster.starhubgo.com/Linear_channels2/514_1920x1080_HTV.png" group-title="新加坡",Lifetime
-http://192.168.2.98:9282/lifetime
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5c7890082be941669ddfb1096b41ee10:e29c76bd9d4be6433ea3a30af82d7de6
-#EXTINF:-1 tvg-id="hits" tvg-logo="https://poster.starhubgo.com/Linear_channels2/519_1920x1080_HTV.png" group-title="新加坡",HITS
-http://192.168.2.98:9282/hits
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8421c9bc0b5241e59fe4377405a5305e:a8570f08dd26e5210041d85d7a84d6f4
-#EXTINF:-1 tvg-id="animax" tvg-logo="https://poster.starhubgo.com/Linear_channels2/532_1920x1080_HTV.png" group-title="新加坡",Animax
-http://192.168.2.98:9282/animax
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4151419d9e5c4723bd2bd9373341e68f:e7935e41e8b0a8a62a68f905a9f641f4
-#EXTINF:-1 tvg-id="ONE.HD.(Mandarin).sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/823_1920x1080_HTV.png" group-title="新加坡",ONE TV Asia
-http://192.168.2.98:9282/onetvasia
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c664bbf4728442b0bb914b9bd2280240:9a97525d9864732487668683cdc30ff0
-#EXTINF:-1 tvg-id="tvbjade" tvg-logo="https://poster.starhubgo.com/Linear_channels2/838_1920x1080_HTV.png" group-title="新加坡",TVB Jade
-http://192.168.2.98:9282/tvbjade
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9712e0043af4a4e9e6b50fc304581c7:021e2862340e8956d8ce548af7ef0839
-#EXTINF:-1 tvg-id="hubvvdrama" tvg-logo="https://poster.starhubgo.com/Linear_channels2/855_1920x1080_HTV.png" group-title="新加坡",Hub VV Drama
-http://192.168.2.98:9282/hubvvdrama
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b84174f4f59a4cd2aec7d9a3e278c79e:34d266985f873db4a6f5f6a98d8b4b50
-#EXTINF:-1 tvg-id="tvbxinghe" tvg-logo="https://poster.starhubgo.com/Linear_channels2/859_1920x1080_HTV.png" group-title="新加坡",TVB Xing He
-http://192.168.2.98:9282/tvbxinghe
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1b063c7afa634cd9b78852ccbb936fa2:5d5e5a474a56c88c63904446cdd3f123
-#EXTINF:-1 tvg-id="zeecinema" tvg-logo="https://poster.starhubgo.com/Linear_channels2/130_1920x1080_HTV.png" group-title="新加坡",Zee Cinema
-http://192.168.2.98:9282/zeecinema
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9d97a893d1c42a3ab865f0ea5f85d87:fe1f21eda73955bf58f01cf5449cb289
-#EXTINF:-1 tvg-id="sonymax" tvg-logo="https://poster.starhubgo.com/Linear_channels2/131_1920x1080_HTV.png" group-title="新加坡",Sony Max
-http://192.168.2.98:9282/sonymax
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=edd61b87c5444c63a5f503e6f7cf3de3:e72283be311aa6c5175be86862d96eb3
-#EXTINF:-1 tvg-id="asianetmovies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png" group-title="新加坡",Asianet Movies
-http://192.168.2.98:9282/asianetmovies
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6953b6ee83a94ee6bf9bd3f9a0b41785:58568b1209a5c44b596af7ebd49029a4
-#EXTINF:-1 tvg-id="cinemaone" tvg-logo="https://poster.starhubgo.com/Linear_channels2/145_1920x1080_HTV.png" group-title="新加坡",Cinema One Global
-http://192.168.2.98:9282/cinemaone
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7665df17620b4bffadee0b982ef841f8:c81a61f154ef0ceb60644b154354d04e
-#EXTINF:-1 tvg-id="hitsmovies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/512_1920x1080_HTV.png" group-title="新加坡",Hits Movies
-http://192.168.2.98:9282/hitsmovies
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eec131c3a0af46359a1734acfa9b0e50:fbd97ce2ca444ba3090bd2968809511c
-#EXTINF:-1 tvg-id="hbo" tvg-logo="https://poster.starhubgo.com/Linear_channels2/601_1920x1080_HTV.png" group-title="新加坡",HBO
-http://192.168.2.98:9282/hbo
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7dd4f16f5fd647d79589d923060df12d:e29e7f9e4bd59c0515dd0ad1e83b18a7
-#EXTINF:-1 tvg-id="hbosignature" tvg-logo="https://poster.starhubgo.com/Linear_channels2/603_1920x1080_HTV.png" group-title="新加坡",HBO Signature
-http://192.168.2.98:9282/hbosignature
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7d012c1b7ebe4232b9c9868b8d4af1e7:44bf6fb3a4e044ec4469d6f5588b09f6
-#EXTINF:-1 tvg-id="hbofamily" tvg-logo="https://poster.starhubgo.com/Linear_channels2/604_1920x1080_HTV.png" group-title="新加坡",HBO Family
-http://192.168.2.98:9282/hbofamily
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b3087019c53476da5bf58ff3092f49b:1a6e037e898efb04cd33419486a096fe
-#EXTINF:-1 tvg-id="hbohits" tvg-logo="https://poster.starhubgo.com/Linear_channels2/605_1920x1080_HTV.png" group-title="新加坡",HBO Hits
-http://192.168.2.98:9282/hbohits
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d4c9462406784dc1ae136960ce519d9f:088f3518471c22767c0cf0e4372bccac
-#EXTINF:-1 tvg-id="cinemax" tvg-logo="https://poster.starhubgo.com/Linear_channels2/611_1920x1080_HTV.png" group-title="新加坡",Cinemax
-http://192.168.2.98:9282/cinemax
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3144abd890c9482b924a8f64f71f5da9:01c27f7e51ff7f4a396ee9d951011077
-#EXTINF:-1 tvg-id="celestialmovies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/868_1920x1080_HTV.png" group-title="新加坡",Celestial Movies
-http://192.168.2.98:9282/celestialmovies
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1bf777a86b244608948e5d4c272ade19:a7c600a766773809cb56dc1791831247
-#EXTINF:-1 tvg-id="celestialclassicmovies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/869_1920x1080_HTV.png" group-title="新加坡",Celestial Classic Movies
-http://192.168.2.98:9282/celestialclassicmovies
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c44621930bf54bf0b771b610646e9005:8cafe783be0062021523cb35be913858
-#EXTINF:-1 tvg-id="cbeebies" tvg-logo="https://poster.starhubgo.com/Linear_channels2/303_1920x1080_HTV.png" group-title="新加坡",CBeebies
-http://192.168.2.98:9282/cbeebies
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b329a17ccab74793895b2302b1e8d9dc:d5bab2e51f8597031fe497f6c00addf5
-#EXTINF:-1 tvg-id="nickjr" tvg-logo="https://poster.starhubgo.com/Linear_channels2/304_1920x1080_HTV.png" group-title="新加坡",Nick Jr.
-http://192.168.2.98:9282/nickjr
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59cd13f9432a4b17b3cfb141bb018a4f:01fe6416e1149413db3e7a655a6a445c
-#EXTINF:-1 tvg-id="dreamworks" tvg-logo="https://poster.starhubgo.com/Linear_channels2/606_1920x1080_HTV.png" group-title="新加坡",DreamWorks Channel
-http://192.168.2.98:9282/dreamworks
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7ffa616fd7c1427db5fd75982985b7f7:fcc74119ced123d8457d8ee3d0a95005
-#EXTINF:-1 tvg-id="nickelodeon" tvg-logo="https://poster.starhubgo.com/Linear_channels2/314_1920x1080_HTV.png" group-title="新加坡",Nickelodeon
-http://192.168.2.98:9282/nickelodeon
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c4648ad8290a410a85781044307672ae:78bcd2f197a761ea3a885d13971d6aa9
-#EXTINF:-1 tvg-id="cartoonnetwork" tvg-logo="https://poster.starhubgo.com/Linear_channels2/316_1920x1080_HTV.png" group-title="新加坡",Cartoon Network
-http://192.168.2.98:9282/cartoonnetwork
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=aaefa438407c4e39be6944fb82b952df:9fa8872f2a8d4d9395c40802527f84ac
-#EXTINF:-1 tvg-id="history" tvg-logo="https://poster.starhubgo.com/Linear_channels2/401_1920x1080_HTV.png" group-title="新加坡",History
-http://192.168.2.98:9282/history
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2cc82e4d16944e3680ecd7f798ad934a:efd9b267c84effe30cf80dd8e9f9d499
-#EXTINF:-1 tvg-id="crimeinvestigation" tvg-logo="https://poster.starhubgo.com/Linear_channels2/403_1920x1080_HTV.png" group-title="新加坡",Crime+Investigation
-http://192.168.2.98:9282/crimeinvestigation
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fad0942337db4c7e910cca2680cbae89:f48adcc739a34ac96a4848ad0bfba6cf
-#EXTINF:-1 tvg-id="bbcearth" tvg-logo="https://poster.starhubgo.com/Linear_channels2/407_1920x1080_HTV.png" group-title="新加坡",BBC Earth
-http://192.168.2.98:9282/bbcearth
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=58e01c2c642b407197ee4773d19c1b02:fea2e9072ca6f49f297e5123d75cf490
-#EXTINF:-1 tvg-id="discovery" tvg-logo="https://poster.starhubgo.com/Linear_channels2/422_1920x1080_HTV.png" group-title="新加坡",Discovery Channel
-http://192.168.2.98:9282/discovery
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f73a324d13e14b51ae6576655c2646c2:eb2aeda95806929f93f744a3c1137458
-#EXTINF:-1 tvg-id="travelxp" tvg-logo="https://poster.starhubgo.com/Linear_channels2/427_1920x1080_HTV.png" group-title="新加坡",Travelxp
-http://192.168.2.98:9282/travelxp
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=06bbd3e5972746be9307aff0ca171ef1:63d0ed83314277f18961f29fd7e90e03
-#EXTINF:-1 tvg-id="bbclifestyle" tvg-logo="https://poster.starhubgo.com/Linear_channels2/432_1920x1080_HTV.png" group-title="新加坡",BBC Lifestyle
-http://192.168.2.98:9282/bbclifestyle
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c1ac1cd0128240e18b68f337fe871b59:372c1435914f835639e2595c0670b0ed
-#EXTINF:-1 tvg-id="hgtv" tvg-logo="https://poster.starhubgo.com/Linear_channels2/437_1920x1080_HTV.png" group-title="新加坡",HGTV
-http://192.168.2.98:9282/hgtv
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1fa97b3bd1e64a4aa5eb9b42a7da036e:6d6f02aada98526dbf8191f70b0bff6b
-#EXTINF:-1 tvg-id="citra" tvg-logo="https://poster.starhubgo.com/Linear_channels2/115_1920x1080_HTV.png" group-title="新加坡",Citra Entertainment
-http://192.168.2.98:9282/citra
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5f3a6256209f40028a2954d02f3de31d:15e506cc2530e5e7c0a71d5561dc4d02
-#EXTINF:-1 tvg-id="karisma" tvg-logo="https://poster.starhubgo.com/Linear_channels2/116_1920x1080_HTV.png" group-title="新加坡",Karisma
-http://192.168.2.98:9282/karisma
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8b08559f2efb4075b6b31666b412932d:f574a17ae1805bf390b58d2bf814c062
-#EXTINF:-1 tvg-id="astrowarna" tvg-logo="https://poster.starhubgo.com/Linear_channels2/118_1920x1080_HTV.png" group-title="新加坡",Astro Warna
-http://192.168.2.98:9282/astrowarna
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0510cd2f13504601956fb58167de6beb:bdd71968a15b634b3e097173a8b7ea7b
-#EXTINF:-1 tvg-id="sensasi" tvg-logo="https://poster.starhubgo.com/Linear_channels2/123_1920x1080_HTV.png" group-title="新加坡",Astro Sensasi
-http://192.168.2.98:9282/sensasi
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=daa2d5016af54ce5933c9034d5c21ddf:4cb6857673fb8f3adb6c620d134b8607
-#EXTINF:-1 tvg-id="zeetv" tvg-logo="https://poster.starhubgo.com/Linear_channels2/125_1920x1080_HTV.png" group-title="新加坡",Zee TV
-http://192.168.2.98:9282/zeetv
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11638fd3d4294a00a06a96752386c974:1631bf2a7e1c01aa9be0777798cbacbc
-#EXTINF:-1 tvg-id="sonyent" tvg-logo="https://poster.starhubgo.com/Linear_channels2/127_1920x1080_HTV.png" group-title="新加坡",Sony Entertainment Television
-http://192.168.2.98:9282/sonyent
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3c85f99a0dfc43ec97f31d1887d0bf15:7746516d0361659ca71d8a8457764f9e
-#EXTINF:-1 tvg-id="colors" tvg-logo="https://poster.starhubgo.com/Linear_channels2/128_1920x1080_HTV.png" group-title="新加坡",Colors
-http://192.168.2.98:9282/colors
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=48fe2c0e229848eca6c540290d29be8d:449b22a83e46cf2f337bf71f5b2c3bd3
-#EXTINF:-1 tvg-id="colorstamil" tvg-logo="https://poster.starhubgo.com/Linear_channels2/132_1920x1080_HTV.png" group-title="新加坡",Colors Tamil
-http://192.168.2.98:9282/colorstamil
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c5261f30f630483e83ca4d5239cbd4b6:24704616ade384abae6cebc7e62c6c80
-#EXTINF:-1 tvg-id="suntv" tvg-logo="https://poster.starhubgo.com/Linear_channels2/133_1920x1080_HTV.png" group-title="新加坡",Sun TV
-http://192.168.2.98:9282/suntv
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ed89bf895a514836bc3235042b1cba80:804a3b2bbc0e9b3ba4db96889349e81b
-#EXTINF:-1 tvg-id="sunmusic" tvg-logo="https://poster.starhubgo.com/Linear_channels2/134_1920x1080_HTV.png" group-title="新加坡",Sun Music
-http://192.168.2.98:9282/sunmusic
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c496a02d46f544579384af6834469cd7:c32bb1120a1e9acc6ffbbca374f0a899
-#EXTINF:-1 tvg-id="vijaytv" tvg-logo="https://poster.starhubgo.com/Linear_channels2/135_1920x1080_HTV.png" group-title="新加坡",Vijay TV
-http://192.168.2.98:9282/vijaytv
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c584a57a5edc44e1b9e58047019a6c95:14c86305c458b457a91affeffec3bcff
-#EXTINF:-1 tvg-id="zeethirai" tvg-logo="https://poster.starhubgo.com/Linear_channels2/137_1920x1080_HTV.png" group-title="新加坡",Zee Thirai
-http://192.168.2.98:9282/zeethirai
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=47dde0640e614122a874b78be75ea286:e33fdb7f39f5322f14b82f4abdb192e2
-#EXTINF:-1 tvg-id="zeetamil" tvg-logo="https://poster.starhubgo.com/Linear_channels2/138_1920x1080_HTV.png" group-title="新加坡",Zee Tamil
-http://192.168.2.98:9282/zeetamil
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=32233523503442728319f13e66eabe1d:9176ac4e76ce299db6e5d86dd7efac88
-#EXTINF:-1 tvg-id="asianet" tvg-logo="https://poster.starhubgo.com/Linear_channels2/139_1920x1080_HTV.png" group-title="新加坡",Asianet
-http://192.168.2.98:9282/asianet
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7444d9d4f4c441e4a9636b4a06822d1e:95e1b9d523beca239ff7c5e74df5f652
-#EXTINF:-1 tvg-id="tv5monde" tvg-logo="https://poster.starhubgo.com/Linear_channels2/152_1920x1080_HTV.png" group-title="新加坡",TV5Monde Asie
-http://192.168.2.98:9282/tv5monde
 
 
 
@@ -4054,6 +3637,7 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd
 
 
 
+
 #EXTINF:-1 tvg-id="cnn" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/MSky/CNN.png" group-title="越南频道",CNN [VTVprime]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -4221,6 +3805,13 @@ https://livebytatm.vtvprime.vn/live/data8/VTV6/Live_DASHDRM/VTV6.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livesct.vtvprime.vn/Live_DASHDRM1/VTV7_HD/manifest.mpd
+
+#EXTINF:-1 tvg-id="VTVCT" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV Cần Thơ.png" group-title="越南频道",VTV 10 [VTVprime]
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
+https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 
 #EXTINF:-1 tvg-id="sctv1hd" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV1.png" group-title="越南频道",SCTV1 (Hài) [VTVprime]
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4628,49 +4219,49 @@ https://livemsk.vtvprime.vn/live_dzones/aplus.smil/manifest.mpd
 
 
 
-#EXTINF:-1 tvg-id="boxmovie1" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/InTheBox/BoxMovie1.png" group-title="越南频道,Box Movie 1 [SeeNow]
+#EXTINF:-1 tvg-id="boxmovie1" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/InTheBox/BoxMovie1.png" group-title="越南频道",Box Movie 1 [SeeNow]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livevlisctcdnw.seenow.vn/mean/BM1/manifest.mpd
 
-#EXTINF:-1 tvg-id="hollywoodclassics" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/InTheBox/HollywoodClassics.png" group-title="越南频道,Hollywood Classics [SeeNow]
+#EXTINF:-1 tvg-id="hollywoodclassics" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/InTheBox/HollywoodClassics.png" group-title="越南频道",Hollywood Classics [SeeNow]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livevlisctcdnw.seenow.vn/mean/HC/manifest.mpd
 
-#EXTINF:-1 tvg-id="boxhits" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/InTheBox/BoxHits.png" group-title="越南频道,Box Hits [SeeNow]
+#EXTINF:-1 tvg-id="boxhits" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/InTheBox/BoxHits.png" group-title="越南频道",Box Hits [SeeNow]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livevlisctcdnw.seenow.vn/mean/BOXHIT/manifest.mpd
 
-#EXTINF:-1 tvg-id="musicbox" tvg-logo="https://img-zlr1.tv360.vn/image1/2023/07/20/10/1689822939536/68d521f6938e_640_360.png" group-title="越南频道,Music Box [SeeNow]
+#EXTINF:-1 tvg-id="musicbox" tvg-logo="https://img-zlr1.tv360.vn/image1/2023/07/20/10/1689822939536/68d521f6938e_640_360.png" group-title="越南频道",Music Box [SeeNow]
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2942ed303e0d40c9b99c94c587bbf509:96cda24109734fb7920d799d58d1a9ae
 https://livevlisctcdnw.seenow.vn/livesnv2/MUSICBOX/manifest.mpd
 
-#EXTINF:-1 tvg-id="outdoorhd" tvg-logo="https://freem3u.xyz/static/images/global/outdoor.png" group-title="越南频道,Outdoor [SeeNow]
+#EXTINF:-1 tvg-id="outdoorhd" tvg-logo="https://freem3u.xyz/static/images/global/outdoor.png" group-title="越南频道",Outdoor [SeeNow]
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
 https://livevlisctcdnw.seenow.vn/mean/OUTDOORCHANNEL/manifest.mpd
 
-#EXTINF:-1 tvg-id="onviegiaitri" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTVCab/OnVieGiaiTri.png" group-title="越南频道,ON Vie Giải trí [SeeNow]
+#EXTINF:-1 tvg-id="onviegiaitri" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTVCab/OnVieGiaiTri.png" group-title="越南频道",ON Vie Giải trí [SeeNow]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3e1c6077ab034d3b9f02d0ae43825eec:c40b6a2c7b94cbd4958b1d93d9b23aed
 https://livevlisctcdnw.seenow.vn/livesnv2/GIAITRI_TV_HD/manifest.mpd
 
-#EXTINF:-1 tvg-id="onphimviet" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTVCab/OnPhimViet.png" group-title="越南频道,ON Phim Việt [SeeNow]
+#EXTINF:-1 tvg-id="onphimviet" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTVCab/OnPhimViet.png" group-title="越南频道",ON Phim Việt [SeeNow]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4900,13 +4491,6 @@ https://livevlisctcdnw.seenow.vn/livesnv2/VTV8_HD/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
 https://livevlisctcdnw.seenow.vn/livesnv2/VTV9_HD/manifest.mpd
-
-#EXTINF:-1 tvg-id="VTVCT" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV Cần Thơ.png" group-title="越南频道",VTV 10 [SeeNow]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
-https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wangjun99999/logo/refs/heads/main/VN/VTVPrime.png" group-title="越南频道",VTVPrime 1 [SeeNow]
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
